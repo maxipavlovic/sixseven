@@ -1,0 +1,38 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "six seven",
+      "intents": [
+        {
+          "name": "SixSevenIntent",
+          "slots": [],
+          "samples": [
+            "six seven",
+            "say six seven",
+            "six seven please",
+            "do six seven",
+            "hit me with six seven",
+            "give me six seven",
+            "doot doot"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        }
+      ]
+    }
+  }
+}

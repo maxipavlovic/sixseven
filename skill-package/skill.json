@@ -1,0 +1,35 @@
+{
+  "manifest": {
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "sourceDir": "lambda",
+          "uri": "amzn1.ask.skill.placeholder"
+        }
+      }
+    },
+    "manifestVersion": "1.0",
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "name": "Six Seven",
+          "summary": "Says Six Seven back to you.",
+          "description": "A fun skill that responds with Six Seven when you say Six Seven. Six Seven!",
+          "examplePhrases": [
+            "Alexa, six seven",
+            "Alexa, open six seven",
+            "Alexa, ask six seven to say six seven"
+          ],
+          "keywords": [
+            "six seven",
+            "meme",
+            "fun"
+          ]
+        }
+      },
+      "isAvailableWorldwide": true,
+      "testingInstructions": "Say 'Alexa, six seven' and it will respond with 'Six Seven'.",
+      "category": "NOVELTY_HUMOR"
+    }
+  }
+}
